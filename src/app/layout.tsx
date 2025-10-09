@@ -9,7 +9,6 @@ const inter = Inter({ subsets: ["latin"] });
 export const metadata: Metadata = {
   title: "Rémi Sulpice | Fullstack Developer",
   description: "Hi ! I\'m Rémi Sulpice, a Fullstack Developer based in France. I love building web applications and I\'m passionate about learning new technologies.",
-  icon: "/favicon.ico",
 };
 
 export default function RootLayout({

@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+/* ─── DARK THEME (default) ────────────────────────────────────────── */
+:root,
+html.dark {
+  --bg:            #0a0a0f;
+  --bg-card:       #111118;
+  --bg-card-2:     #16161f;
+  --nav-bg:        rgba(10, 10, 15, 0.75);
+  --border:        rgba(255, 255, 255, 0.07);
+  --text:          #e4e4f0;
+  --text-muted:    #6b6b85;
+  --text-dim:      #3a3a52;
+  --primary:       #06b6d4;
+  --primary-dim:   rgba(6, 182, 212, 0.15);
+  --primary-glow:  rgba(6, 182, 212, 0.08);
+  --featured-tint: #0d1820;
+  --shadow-nav:    0 1px 0 rgba(255, 255, 255, 0.04);
+  --dot-dim-r: 255; --dot-dim-g: 255; --dot-dim-b: 255; --dot-dim-a: 0.14;
+  --dot-cyan-r: 6;  --dot-cyan-g: 182; --dot-cyan-b: 212;
+}
+
+/* ─── LIGHT THEME ─────────────────────────────────────────────────── */
+html.light {
+  --bg:            #f8f8fc;
+  --bg-card:       #ffffff;
+  --bg-card-2:     #f0f0f7;
+  --nav-bg:        rgba(248, 248, 252, 0.82);
+  --border:        rgba(0, 0, 0, 0.08);
+  --text:          #111118;
+  --text-muted:    #52526b;
+  --text-dim:      #aaaacc;
+  --primary:       #0891b2;
+  --primary-dim:   rgba(8, 145, 178, 0.10);
+  --primary-glow:  rgba(8, 145, 178, 0.06);
+  --featured-tint: #e0f4f8;
+  --shadow-nav:    0 1px 0 rgba(0, 0, 0, 0.06);
+  --dot-dim-r: 0;   --dot-dim-g: 0;   --dot-dim-b: 0;   --dot-dim-a: 0.10;
+  --dot-cyan-r: 8;  --dot-cyan-g: 145; --dot-cyan-b: 178;
+}
+
+/* ─── BASE ────────────────────────────────────────────────────────── */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  overflow-x: hidden;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+/* ─── SCROLLBAR ───────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--text-dim); border-radius: 3px; }
+
+/* ─── SELECTION ───────────────────────────────────────────────────── */
+::selection {
+  background: var(--primary-dim);
+  color: var(--text);
+}
+
+/* ─── UTILITY CLASSES ─────────────────────────────────────────────── */
+.bg-page       { background-color: var(--bg); }
+.bg-card       { background-color: var(--bg-card); }
+.bg-card-2     { background-color: var(--bg-card-2); }
+.border-base   { border-color: var(--border); }
+.text-base     { color: var(--text); }
+.text-muted    { color: var(--text-muted); }
+.text-dim      { color: var(--text-dim); }
+.text-primary  { color: var(--primary); }
+
+/* ─── ANIMATIONS ──────────────────────────────────────────────────── */
+@keyframes pulse-dot {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.35; }
+}
+
+@keyframes scroll-line {
+  0%, 100% { transform: scaleY(1); opacity: 0.5; }
+  50%       { transform: scaleY(0.55); opacity: 1; }
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.animate-pulse-dot  { animation: pulse-dot 2s ease-in-out infinite; }
+.animate-scroll-line { animation: scroll-line 2s ease-in-out infinite; }
+.animate-fade-up    { animation: fade-up 0.5s ease-out forwards; }

@@ -1,0 +1,61 @@
+# Rémi Sulpice — remi-sulpice.com
+
+## Identity
+Name: Rémi Sulpice
+Role: Senior Fullstack Engineer / Product Engineer / AI Product Engineer
+Location: France — open to remote across Europe
+Email: remi.sulpice@gmail.com
+LinkedIn: https://www.linkedin.com/in/remi-sulpice
+GitHub: https://github.com/remi-sulpice
+
+## Summary
+Product-minded engineer building useful AI systems. 7 years of fullstack engineering
+experience across B2B, startup, and enterprise environments. 2+ years teaching web
+development (500+ developers, 97% satisfaction). 1 year as technical Product Owner
+in an enterprise AI/cloud context. Growing specialization in applied AI, LLM workflows,
+RAG pipelines, knowledge systems, and decision-support tools.
+
+## Core Stack
+TypeScript, JavaScript, React, Node.js, Python, FastAPI, PostgreSQL, Docker,
+REST APIs, LLM integration, RAG, Supabase, Vercel
+
+## Career Narrative
+fullstack engineer → technical teacher → technical product owner → AI product builder
+
+## Target Roles
+Primary: Senior Fullstack Engineer, Product Engineer, AI Product Engineer
+Secondary: Applied AI Engineer, Technical Product Owner / Manager
+
+## Experience
+
+### Orange Business Services / ENOVA Group (Jan 2025 – Present)
+Role: Software Engineer → Technical Product Owner
+- Backend services in distributed API-first environment (Python, FastAPI)
+- Document retrieval, knowledge systems, AI-enabled internal tools
+- LLM/RAG workflows: ~40% reduction in targeted technical analysis time
+- Backlog ownership, prioritization, business-to-tech translation
+- Enterprise B2B SaaS, SD-WAN / network management / cloud / AI context
+
+### Tekk Dev (2023 – 2024)
+Role: Fullstack Developer / Entrepreneur
+- Node.js, React, PostgreSQL — REST APIs and modular architectures
+- Booking, inventory, and business web applications
+
+### O'clock School (2021 – 2023)
+Role: Programming Teacher & Developer
+- Trained 500+ developers in React, Node.js, Docker, architecture, Scrum
+- 97% learner satisfaction rate
+
+### Soledis (2020 – 2021)
+Role: Fullstack Developer
+- E-commerce B2B/B2C — ~40% load time improvement
+
+### Préfecture de Police de Paris (2018 – 2019)
+Role: Fullstack Developer
+- Internal inventory management app — ~30% operational improvement
+
+## Projects
+1. AI-powered technology watch & decision-support system (personal)
+2. AI decision support for SD-WAN (Orange Business)
+3. AI knowledge assistant for Confluence (Orange Business)
+4. Developer skills development platform (concept)

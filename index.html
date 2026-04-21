@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Theme init before first paint — prevents dark/light flash -->
+    <script>
+      (function(){
+        var s = localStorage.getItem('theme');
+        var dark = s ? s === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var h = document.documentElement;
+        h.classList.toggle('dark', dark);
+        h.classList.toggle('light', !dark);
+        var m = document.querySelector('meta[name="color-scheme"]');
+        if (m) m.content = dark ? 'dark' : 'light';
+        var t = document.querySelector('meta[name="theme-color"]');
+        if (t) t.content = dark ? '#0a0a0f' : '#f8f8fc';
+      })();
+    </script>
+
+    <!-- Primary Meta Tags -->
+    <title>Rémi Sulpice — Ingénieur orienté produit</title>
+    <meta name="title" content="Rémi Sulpice — Ingénieur orienté produit, builder de systèmes IA utiles" />
+    <meta name="description" content="Ingénieur fullstack senior évoluant vers le product building IA. 7 ans d'expérience, 500+ développeurs formés, spécialisation en outils IA, RAG, systèmes de connaissance." />
+    <meta name="author" content="Rémi Sulpice" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Canonical & hreflang -->
+    <link rel="canonical" href="https://remi-sulpice.com/" />
+    <link rel="alternate" hreflang="fr" href="https://remi-sulpice.com/" />
+    <link rel="alternate" hreflang="en" href="https://remi-sulpice.com/en" />
+    <link rel="alternate" hreflang="x-default" href="https://remi-sulpice.com/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://remi-sulpice.com/" />
+    <meta property="og:title" content="Rémi Sulpice — Ingénieur orienté produit, builder de systèmes IA utiles" />
+    <meta property="og:description" content="Ingénieur fullstack senior évoluant vers le product building IA. 7 ans d'expérience, 500+ développeurs formés." />
+    <meta property="og:site_name" content="remi-sulpice.com" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:locale:alternate" content="en_US" />
+
+    <!-- Theme & App -->
+    <meta name="theme-color" content="#0a0a0f" />
+    <meta name="color-scheme" content="dark" />
+
+    <!-- Favicon (placeholder SVG) -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "@id": "https://remi-sulpice.com/#person",
+      "name": "Rémi Sulpice",
+      "url": "https://remi-sulpice.com",
+      "email": "remi.sulpice@gmail.com",
+      "jobTitle": ["Senior Fullstack Engineer", "Product Engineer", "AI Product Engineer"],
+      "knowsAbout": [
+        "Fullstack Engineering", "TypeScript", "React", "Node.js", "Python", "FastAPI",
+        "PostgreSQL", "Docker", "LLM Integration", "RAG", "AI Product Building",
+        "Technical Product Ownership", "Web Development Teaching"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/remi-sulpice",
+        "https://github.com/remi-sulpice"
+      ],
+      "address": { "@type": "PostalAddress", "addressCountry": "FR" }
+    }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
